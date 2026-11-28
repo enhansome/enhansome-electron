@@ -19,11 +19,11 @@
                     "id": 41881900,
                     "language": "TypeScript",
                     "license": "MIT",
-                    "last_commit": "2026-11-28T00:31:57Z",
-                    "open_issues": 21904,
+                    "last_commit": "2026-11-28T22:34:41Z",
+                    "open_issues": 21926,
                     "owner": "microsoft",
                     "repo": "vscode",
-                    "stars": 195741,
+                    "stars": 195720,
                     "topics": [
                       "editor",
                       "electron",
@@ -50,7 +50,7 @@
                     "open_issues": 1048,
                     "owner": "vercel",
                     "repo": "hyper",
-                    "stars": 44741,
+                    "stars": 44739,
                     "topics": [
                       "css",
                       "html",
@@ -81,7 +81,7 @@
                     "open_issues": 82,
                     "owner": "webtorrent",
                     "repo": "webtorrent-desktop",
-                    "stars": 10152,
+                    "stars": 10153,
                     "topics": [
                       "bittorrent",
                       "electron",
@@ -143,7 +143,7 @@
                     "open_issues": 300,
                     "owner": "marktext",
                     "repo": "marktext",
-                    "stars": 64453,
+                    "stars": 64476,
                     "topics": [
                       "editor",
                       "electron",
@@ -173,11 +173,11 @@
                     "id": 162279822,
                     "language": "TypeScript",
                     "license": "NOASSERTION",
-                    "last_commit": "2026-11-27T18:15:01Z",
-                    "open_issues": 156,
+                    "last_commit": "2026-11-28T16:47:59Z",
+                    "open_issues": 157,
                     "owner": "agalwood",
                     "repo": "Motrix",
-                    "stars": 58892,
+                    "stars": 58921,
                     "topics": [
                       "aria2",
                       "bt",
@@ -207,10 +207,10 @@
                     "language": "TypeScript",
                     "license": "GPL-2.0",
                     "last_commit": "2026-11-25T13:50:45Z",
-                    "open_issues": 194,
+                    "open_issues": 196,
                     "owner": "mifi",
                     "repo": "lossless-cut",
-                    "stars": 46484,
+                    "stars": 46507,
                     "topics": [
                       "codec",
                       "cut",
@@ -242,7 +242,7 @@
                     "open_issues": 926,
                     "owner": "Kong",
                     "repo": "insomnia",
-                    "stars": 40199,
+                    "stars": 40202,
                     "topics": [
                       "api",
                       "api-client",
@@ -274,7 +274,7 @@
                     "open_issues": 708,
                     "owner": "balena-io",
                     "repo": "etcher",
-                    "stars": 34780,
+                    "stars": 34785,
                     "topics": [
                       "cross-platform",
                       "etcher",
@@ -296,11 +296,11 @@
                     "id": 1198539,
                     "language": "JavaScript",
                     "license": "MIT",
-                    "last_commit": "2026-11-27T19:47:21Z",
-                    "open_issues": 20,
+                    "last_commit": "2026-11-28T21:57:27Z",
+                    "open_issues": 18,
                     "owner": "lutzroeder",
                     "repo": "netron",
-                    "stars": 33732,
+                    "stars": 33738,
                     "topics": [
                       "ai",
                       "coreml",
@@ -335,10 +335,10 @@
                     "language": "TypeScript",
                     "license": "NOASSERTION",
                     "last_commit": "2026-11-27T13:23:28Z",
-                    "open_issues": 1254,
+                    "open_issues": 1252,
                     "owner": "beekeeper-studio",
                     "repo": "beekeeper-studio",
-                    "stars": 23936,
+                    "stars": 23940,
                     "topics": [
                       "cockroachdb",
                       "database-client",
@@ -380,7 +380,7 @@
                     "open_issues": 732,
                     "owner": "notable",
                     "repo": "notable",
-                    "stars": 23489,
+                    "stars": 23488,
                     "topics": [
                       "cross-platform",
                       "electron",
@@ -410,7 +410,7 @@
                     "open_issues": 613,
                     "owner": "wavetermdev",
                     "repo": "waveterm",
-                    "stars": 22751,
+                    "stars": 22755,
                     "topics": [
                       "command-line",
                       "developer-tools",
@@ -437,7 +437,7 @@
                     "language": "TypeScript",
                     "license": "MIT",
                     "last_commit": "2024-11-12T15:32:40Z",
-                    "open_issues": 261,
+                    "open_issues": 263,
                     "owner": "wulkano",
                     "repo": "Kap",
                     "stars": 19441,
@@ -474,11 +474,11 @@
                     "id": 68968979,
                     "language": "TypeScript",
                     "license": "AGPL-3.0",
-                    "last_commit": "2026-11-27T10:34:39Z",
+                    "last_commit": "2026-11-28T16:35:29Z",
                     "open_issues": 8,
                     "owner": "nukeop",
                     "repo": "nuclear",
-                    "stars": 19026,
+                    "stars": 19027,
                     "topics": [
                       "desktop-app",
                       "linux",
@@ -511,10 +511,10 @@
                     "language": "TypeScript",
                     "license": "GPL-3.0",
                     "last_commit": "2026-11-26T18:12:26Z",
-                    "open_issues": 25,
+                    "open_issues": 28,
                     "owner": "Foundry376",
                     "repo": "Mailspring",
-                    "stars": 18040,
+                    "stars": 18041,
                     "topics": [
                       "electron",
                       "electron-app",
@@ -570,10 +570,10 @@
                     "language": "TypeScript",
                     "license": "AGPL-3.0",
                     "last_commit": "2026-11-19T15:28:16Z",
-                    "open_issues": 907,
+                    "open_issues": 908,
                     "owner": "signalapp",
                     "repo": "Signal-Desktop",
-                    "stars": 16737,
+                    "stars": 16744,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:58:03.523Z"
@@ -594,7 +594,7 @@
                     "open_issues": 441,
                     "owner": "keeweb",
                     "repo": "keeweb",
-                    "stars": 13046,
+                    "stars": 13044,
                     "topics": [
                       "electron",
                       "javascript",
@@ -619,11 +619,11 @@
                     "id": 325550081,
                     "language": "TypeScript",
                     "license": "GPL-3.0",
-                    "last_commit": "2026-11-28T00:11:58Z",
-                    "open_issues": 962,
+                    "last_commit": "2026-11-28T22:06:55Z",
+                    "open_issues": 960,
                     "owner": "Heroic-Games-Launcher",
                     "repo": "HeroicGamesLauncher",
-                    "stars": 12713,
+                    "stars": 12724,
                     "topics": [
                       "amazon-prime",
                       "electron",
@@ -747,7 +747,7 @@
                     "open_issues": 73,
                     "owner": "cerebroapp",
                     "repo": "cerebro",
-                    "stars": 8574,
+                    "stars": 8573,
                     "topics": [
                       "cerebro",
                       "electron",
@@ -773,7 +773,7 @@
                     "open_issues": 263,
                     "owner": "MarshallOfSound",
                     "repo": "Google-Play-Music-Desktop-Player-UNOFFICIAL-",
-                    "stars": 8191,
+                    "stars": 8190,
                     "topics": [
                       "cross-platform",
                       "electron",
@@ -800,7 +800,7 @@
                     "open_issues": 297,
                     "owner": "sindresorhus",
                     "repo": "caprine",
-                    "stars": 7426,
+                    "stars": 7427,
                     "topics": [
                       "app",
                       "caprine",
@@ -833,7 +833,7 @@
                     "open_issues": 269,
                     "owner": "aleksey-hoffman",
                     "repo": "sigma-file-manager",
-                    "stars": 7041,
+                    "stars": 7045,
                     "topics": [
                       "alternative",
                       "app",
@@ -895,7 +895,7 @@
                     "open_issues": 140,
                     "owner": "Splode",
                     "repo": "pomotroid",
-                    "stars": 5639,
+                    "stars": 5638,
                     "topics": [
                       "pomodoro",
                       "pomodoro-technique",
@@ -921,7 +921,7 @@
                     "id": 36029706,
                     "language": "TypeScript",
                     "license": "MIT",
-                    "last_commit": "2026-11-27T16:51:20Z",
+                    "last_commit": "2026-11-28T15:02:30Z",
                     "open_issues": 22,
                     "owner": "gitify-app",
                     "repo": "gitify",
@@ -960,10 +960,10 @@
                     "language": "TypeScript",
                     "license": "GPL-2.0",
                     "last_commit": "2026-11-27T02:36:53Z",
-                    "open_issues": 259,
+                    "open_issues": 261,
                     "owner": "Automattic",
                     "repo": "simplenote-electron",
-                    "stars": 5300,
+                    "stars": 5299,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:58:03.523Z"
@@ -984,7 +984,7 @@
                     "open_issues": 91,
                     "owner": "emqx",
                     "repo": "MQTTX",
-                    "stars": 5112,
+                    "stars": 5113,
                     "topics": [
                       "cli",
                       "cross-platform",
@@ -1138,7 +1138,7 @@
                     "open_issues": 130,
                     "owner": "BoostIO",
                     "repo": "BoostNote-App",
-                    "stars": 4038,
+                    "stars": 4039,
                     "topics": [
                       "agile-development",
                       "boostnote",
@@ -1232,7 +1232,7 @@
                     "open_issues": 191,
                     "owner": "klaudiosinani",
                     "repo": "tusk",
-                    "stars": 3153,
+                    "stars": 3152,
                     "topics": [
                       "app",
                       "desktop",
@@ -1259,7 +1259,7 @@
                     "open_issues": 33,
                     "owner": "szTheory",
                     "repo": "exifcleaner",
-                    "stars": 2923,
+                    "stars": 2928,
                     "topics": [
                       "concurrency",
                       "dark-mode",
@@ -1301,7 +1301,7 @@
                     "open_issues": 135,
                     "owner": "sedwards2009",
                     "repo": "extraterm",
-                    "stars": 2836,
+                    "stars": 2837,
                     "topics": [
                       "javascript",
                       "ssh-client",
@@ -1448,7 +1448,7 @@
                     "open_issues": 75,
                     "owner": "martpie",
                     "repo": "museeks",
-                    "stars": 2143,
+                    "stars": 2142,
                     "topics": [
                       "cross-platform",
                       "electron",
@@ -1640,7 +1640,7 @@
                     "id": 64225407,
                     "language": "TypeScript",
                     "license": "GPL-3.0",
-                    "last_commit": "2026-11-27T08:11:05Z",
+                    "last_commit": "2026-11-28T08:09:20Z",
                     "open_issues": 129,
                     "owner": "wireapp",
                     "repo": "wire-desktop",
@@ -1820,11 +1820,11 @@
                     "id": 194523292,
                     "language": "Rust",
                     "license": "GPL-3.0",
-                    "last_commit": "2026-11-27T07:55:51Z",
-                    "open_issues": 6,
+                    "last_commit": "2026-11-28T11:16:46Z",
+                    "open_issues": 12,
                     "owner": "fwdai",
                     "repo": "rowel",
-                    "stars": 974,
+                    "stars": 975,
                     "topics": [
                       "ai-agents",
                       "claude-code",
@@ -2512,7 +2512,7 @@
             "open_issues": 17,
             "owner": "electron",
             "repo": "minimal-repro",
-            "stars": 11430,
+            "stars": 11429,
             "topics": []
           },
           "first_seen": "2026-08-29T00:58:03.523Z"
@@ -2585,7 +2585,7 @@
             "open_issues": 8,
             "owner": "cawa-93",
             "repo": "vite-electron-builder",
-            "stars": 2989,
+            "stars": 2988,
             "topics": [
               "best-practices",
               "boilerplate",
@@ -2738,7 +2738,7 @@
                 "id": 75425073,
                 "language": "TypeScript",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T12:40:26Z",
+                "last_commit": "2026-11-28T17:12:08Z",
                 "open_issues": 24,
                 "owner": "pubkey",
                 "repo": "rxdb",
@@ -2808,11 +2808,11 @@
                 "id": 35998691,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-27T17:59:57Z",
-                "open_issues": 37,
+                "last_commit": "2026-11-28T21:14:01Z",
+                "open_issues": 40,
                 "owner": "electron-userland",
                 "repo": "electron-builder",
-                "stars": 14729,
+                "stars": 14730,
                 "topics": [
                   "appx",
                   "auto-update",
@@ -2852,7 +2852,7 @@
                 "open_issues": 208,
                 "owner": "louischatriot",
                 "repo": "nedb",
-                "stars": 13526,
+                "stars": 13527,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:58:03.523Z"
@@ -2873,7 +2873,7 @@
                 "open_issues": 69,
                 "owner": "alex8088",
                 "repo": "electron-vite",
-                "stars": 5649,
+                "stars": 5650,
                 "topics": [
                   "bytecode",
                   "electron",
@@ -2903,7 +2903,7 @@
                 "open_issues": 0,
                 "owner": "sindresorhus",
                 "repo": "electron-store",
-                "stars": 5030,
+                "stars": 5031,
                 "topics": [
                   "config",
                   "data-persistence",
@@ -3063,7 +3063,7 @@
                 "open_issues": 16,
                 "owner": "MarshallOfSound",
                 "repo": "electron-devtools-installer",
-                "stars": 1223,
+                "stars": 1224,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:58:03.523Z"
@@ -3148,7 +3148,7 @@
                 "id": 114102066,
                 "language": "TypeScript",
                 "license": "MPL-2.0",
-                "last_commit": "2026-11-27T20:36:29Z",
+                "last_commit": "2026-11-28T20:43:44Z",
                 "open_issues": 33,
                 "owner": "ghostery",
                 "repo": "adblocker",
@@ -3511,7 +3511,7 @@
                 "open_issues": 4,
                 "owner": "electron",
                 "repo": "get",
-                "stars": 370,
+                "stars": 371,
                 "topics": [
                   "electron"
                 ]
@@ -3891,7 +3891,7 @@
                 "open_issues": 256,
                 "owner": "nativefier",
                 "repo": "nativefier",
-                "stars": 35190,
+                "stars": 35188,
                 "topics": [
                   "desktop-application",
                   "electron",
@@ -4127,7 +4127,7 @@
             "open_issues": 24,
             "owner": "sindresorhus",
             "repo": "awesome-nodejs",
-            "stars": 67658,
+            "stars": 67662,
             "topics": [
               "awesome",
               "awesome-list",
@@ -4152,7 +4152,7 @@
             "language": null,
             "license": null,
             "last_commit": "2026-11-22T09:47:27Z",
-            "open_issues": 1,
+            "open_issues": 2,
             "owner": "doyensec",
             "repo": "awesome-electronjs-hacking",
             "stars": 691,
@@ -4165,7 +4165,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T00:32:14.669Z",
+    "last_updated": "2026-11-28T22:46:32.877Z",
     "original_repository_info": {
       "archived": false,
       "description": "Useful resources for creating apps with Electron [SUBMISSIONS ARE TEMPORARILY PAUSED BECAUSE I'M TIRED OF REVIEWING LOW-QUALITY STUFF]",
@@ -4177,7 +4177,7 @@
       "open_issues": 10,
       "owner": "sindresorhus",
       "repo": "awesome-electron",
-      "stars": 27374,
+      "stars": 27377,
       "topics": [
         "awesome",
         "awesome-list",
